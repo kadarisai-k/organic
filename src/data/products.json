@@ -1,0 +1,1135 @@
+[
+  {
+    "id": "15",
+    "name": "Mantra Plant Protector",
+    "shortDescription": "Natural protection against pests and diseases",
+    "description": "A natural plant protection solution formulated with organic botanical extracts. It helps protect crops from fungal diseases and plant infections while improving overall plant health and resistance.",
+    "image": "https://drive.google.com/thumbnail?id=1XK7P6P26Ep8vnd99pO5NvVHxBHEIJImW&sz=w800",
+    "category": "fungus-control",
+    "problemsSolved": [
+      "Powdery Mildew",
+      "Pest Attack",
+      "Leaf issues",
+      "Blight",
+      "Pest Infestation"
+    ],
+    "suitableCrops": [
+      "Grapes",
+      "Tomatoes",
+      "Cucumbers",
+      "Rice",
+      "Vegetables"
+    ],
+    "applicationType": "spray",
+    "dosage": "4 ml per liter of water",
+    "frequency": "Every 5–7 days during disease pressure",
+    "ingredients": [
+      "Karanja oil",
+      "Tea tree extract",
+      "Rosemary oil",
+      "Natural antifungal compounds"
+    ],
+    "benefits": [
+      "Preventive and curative action",
+      "Systemic plant protection",
+      "Weather resistant formula",
+      "Enhances plant immunity"
+    ],
+    "featured": true
+  },
+  {
+    "id": "55",
+    "name": "Growell Plant Protector",
+    "shortDescription": "Natural plant growth and protection solution",
+    "description": "Growell Plant Protector is a natural formulation designed to promote healthy plant growth while protecting crops from stress and nutrient deficiencies. It supports strong roots, better vegetative growth, and overall plant vigor.",
+    "image": "https://drive.google.com/thumbnail?id=1Tehp8Dgg1bp3hbECr0wx4n7zKHNy6epX&sz=w800",
+    "category": "growth",
+    "problemsSolved": [
+      "Stunted Growth",
+      "Poor Crop Health",
+      "Crop Stress",
+      "Weak Plant Development",
+      "Poor Root Growth",
+      "Pest Infestation",
+      "Fruit Issues"
+    ],
+    "suitableCrops": [
+      "Rice",
+      "Fruits",
+      "Cereals",
+      "Pulses",
+      "Ornamental"
+    ],
+    "applicationType": "spray",
+    "dosage": "2–3 ml per liter of water",
+    "frequency": "Every 15 days",
+    "ingredients": [
+      "Natural plant extracts",
+      "Growth promoting oils",
+      "Essential nutrients",
+      "Bio-active compounds"
+    ],
+    "benefits": [
+      "Promotes faster and healthier growth",
+      "Improves root and shoot development",
+      "Enhances nutrient absorption",
+      "Increases overall plant strength and yield"
+    ],
+    "featured": true
+  },
+  {
+    "id": "17",
+    "name": "All Out Plant Protector",
+    "shortDescription": "Complete protection against pests and plant diseases",
+    "description": "All Out Plant Protector is a broad-spectrum plant protection solution that helps safeguard crops from multiple pests and diseases. It supports healthy plant growth by reducing stress and improving resistance against common agricultural problems.",
+    "image": "https://drive.google.com/thumbnail?id=1tCJ3Sl4PrDl6V_SsFppZWVH260o0hR6K&sz=w800",
+    "category": "plant-protection",
+    "problemsSolved": [
+      "Pest Infestation",
+      "Leaf Damage",
+      "Plant Stress",
+      "Poor Growth"
+    ],
+    "suitableCrops": [
+      "Vegetables",
+      "Pulses",
+      "Cereals",
+      "Ornamental"
+    ],
+    "applicationType": "spray",
+    "dosage": "3–5 ml per liter of water",
+    "frequency": "Every 7–10 days or as required",
+    "ingredients": [
+      "Natural plant extracts",
+      "Botanical oils",
+      "Bio-active compounds"
+    ],
+    "benefits": [
+      "Broad-spectrum plant protection",
+      "Reduces pest and disease damage",
+      "Improves plant strength",
+      "Supports healthy crop growth"
+    ],
+    "featured": false
+  },
+  {
+    "id": "5L",
+    "name": "Root Power",
+    "shortDescription": "Enhances strong root development and plant vigor",
+    "description": "Root Power is a plant growth promoter formulated to stimulate healthy root development and improve nutrient uptake. It enhances early plant establishment and supports vigorous growth for higher productivity.",
+    "image": "https://drive.google.com/thumbnail?id=16g0vxomqrGvptBV3ormq8eugu6WNQKVw&sz=w800",
+    "category": "growth",
+    "problemsSolved": [
+      "Weak Root System",
+      "Poor Nutrient Uptake",
+      "Slow Plant Growth",
+      "Transplant Shock"
+    ],
+    "suitableCrops": [
+      "Vegetables",
+      "Fruits",
+      "Cereals",
+      "Pulses",
+      "Plantation Crops"
+    ],
+    "applicationType": "mix",
+    "dosage": "3–5 ml per liter of water",
+    "frequency": "Every 10–15 days",
+    "ingredients": [
+      "Root stimulating extracts",
+      "Organic growth promoters",
+      "Essential nutrients"
+    ],
+    "benefits": [
+      "Promotes strong and healthy roots",
+      "Improves nutrient absorption",
+      "Enhances plant establishment",
+      "Increases overall crop performance"
+    ],
+    "featured": false
+  },
+  {
+    "id": "18",
+    "name": "Boxer Plant Protector",
+    "shortDescription": "Powerful protection against pests and plant stress",
+    "description": "Boxer Plant Protector is a broad-spectrum plant protection solution formulated to protect crops from pests and environmental stress. It supports healthy plant growth and improves resistance against common agricultural problems.",
+    "image": "https://drive.google.com/thumbnail?id=1B39I_uSC5dlByF9ohT1PWof8dibIZdb-&sz=w800",
+    "category": "plant-protection",
+    "problemsSolved": [
+      "Pest Infestation",
+      "Leaf Damage",
+      "Plant Stress",
+      "fungus Attack",
+      "Growth Reduction"
+    ],
+    "suitableCrops": [
+      "Vegetables",
+      "Fruits",
+      "Cotton",
+      "Pulses",
+      "Ornamental Plants"
+    ],
+    "applicationType": "spray",
+    "dosage": "3–5 ml per liter of water",
+    "frequency": "Every 7–10 days or as required",
+    "ingredients": [
+      "Botanical extracts",
+      "Natural plant oils",
+      "Bio-active compounds"
+    ],
+    "benefits": [
+      "Provides strong plant protection",
+      "Reduces pest damage",
+      "Improves plant vigor",
+      "Supports healthy crop growth"
+    ],
+    "featured": true
+  },
+  {
+    "id": "19",
+    "name": "Rapigrow Plant Protector",
+    "shortDescription": "Rapid growth support and plant protection",
+    "description": "Rapigrow Plant Protector is designed to enhance plant growth while protecting crops from stress factors. It promotes faster vegetative growth and improves overall plant health and productivity.",
+    "image": "https://drive.google.com/thumbnail?id=1Nuger6ctoo6iS8Q-mPDTOl8CYNCNTFE4&sz=w800",
+    "problemsSolved": [
+      "Slow Plant Growth",
+      "Weak Development",
+      "Nutrient Imbalance",
+      "Plant Stress"
+    ],
+    "suitableCrops": [
+      "Vegetables",
+      "Fruits",
+      "Cereals",
+      "Pulses",
+      "Ornamental Plants"
+    ],
+    "applicationType": "spray",
+    "dosage": "2–3 ml per liter of water",
+    "frequency": "Every 10–15 days",
+    "ingredients": [
+      "Natural growth promoters",
+      "Plant-based oils",
+      "Essential nutrients"
+    ],
+    "benefits": [
+      "Promotes faster plant growth",
+      "Enhances nutrient uptake",
+      "Improves plant strength",
+      "Increases yield potential"
+    ],
+    "featured": true
+  },
+  {
+    "id": "20",
+    "name": "All Clear Plant Protector",
+    "shortDescription": "Clear and complete plant protection solution",
+    "description": "All Clear Plant Protector is formulated to provide effective protection against pests and plant stress. It helps maintain plant health by improving resistance and supporting balanced growth.",
+    "image": "https://drive.google.com/thumbnail?id=1VeQLphuSVi-DVKKtkfXyNPVClaTtRLVc&sz=w800",
+    "category": "plant-protection",
+    "problemsSolved": [
+      "Pest Infestation",
+      "Leaf Damage",
+      "Plant Stress",
+      "Poor Plant Health",
+      "Fruit Issues"
+    ],
+    "suitableCrops": [
+      "Vegetables",
+      "Fruits",
+      "Cotton",
+      "Cereals",
+      "Pulses",
+      "Plantation Crops"
+    ],
+    "applicationType": "spray",
+    "dosage": "3–5 ml per liter of water",
+    "frequency": "Every 7–10 days",
+    "ingredients": [
+      "Natural plant extracts",
+      "Botanical oils",
+      "Bio-active compounds"
+    ],
+    "benefits": [
+      "Provides complete plant protection",
+      "Improves crop resistance",
+      "Supports healthy growth",
+      "Enhances overall plant performance"
+    ],
+    "featured": false
+  },
+{
+  "id": "22",
+  "name": "V-STOP Plant Protector",
+  "shortDescription": "Effective protection against plant pests and diseases",
+  "description": "V-STOP Plant Protector is a reliable plant protection solution designed to control pests and reduce plant stress. It helps maintain healthy crop growth by improving plant resistance and overall vigor.",
+
+  "image": "https://drive.google.com/thumbnail?id=19W0Db1W0j4oGJ8Tjwl3Y5QiYdUneV6wQ&sz=w800",
+
+  "category": "plant-protection",
+
+  "problemsSolved": [
+    "Pest Infestation",
+    "Leaf Damage",
+    "Plant Stress",
+    "Fruit Issues",
+    "Poor Crop Health"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Fruits",
+    "Cereals",
+    "Cotton",
+    "Pulses",
+    "Ornamental Plants"
+  ],
+
+  "applicationType": "spray",
+  "dosage": "3–5 ml per liter of water",
+  "frequency": "Every 7–10 days or as required",
+
+  "ingredients": [
+    "Botanical extracts",
+    "Natural plant oils",
+    "Bio-active compounds"
+  ],
+
+  "benefits": [
+    "Controls common plant pests",
+    "Improves plant resistance",
+    "Supports healthy growth",
+    "Enhances crop performance"
+  ],
+
+  "featured": true
+},
+  {
+  "id": "23",
+  "name": "Root Power Plant Protector",
+  "shortDescription": "Strengthens roots and improves nutrient uptake",
+  "description": "Root Power Plant Protector is formulated to promote strong root development and enhance nutrient absorption. It helps plants establish better root systems, leading to improved growth and productivity.",
+
+  "image": "https://drive.google.com/thumbnail?id=1z3PhL3Sesa3xEh58_g9Lz_pKcTo66-EK&sz=w800",
+  "category": "growth",
+
+  "problemsSolved": [
+    "Weak Root System",
+    "Poor Nutrient Uptake",
+    "Slow Plant Growth",
+    "Transplant Stress",
+    "Pest Attack"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Fruits",
+    "Maize",
+    "Cereals",
+    "Pulses",
+    "Plantation Crops"
+  ],
+
+  "applicationType": "soil application",
+  "dosage": "3–5 ml per liter of water",
+  "frequency": "Every 10–15 days",
+
+  "ingredients": [
+    "Root stimulating extracts",
+    "Organic growth promoters",
+    "Essential nutrients"
+  ],
+
+  "benefits": [
+    "Promotes strong and healthy roots",
+    "Improves nutrient absorption",
+    "Enhances early plant growth",
+    "Increases overall crop yield"
+  ],
+
+  "featured": false
+},
+{
+  "id": "A+S+P+G",
+  "name": "Amruth Plus Plant Protector",
+  "shortDescription": "Improves plant vitality and balanced growth",
+  "description": "Amruth Plus Plant Protector helps enhance overall plant health by improving nutrient absorption and reducing stress. It supports balanced growth and better crop performance.",
+
+  "image": "https://drive.google.com/thumbnail?id=120JdUbhUt9QfL4LKfrqIJgPAYzHxo0P3&sz=w800",
+
+  "category": "growth",
+
+  "problemsSolved": [
+    "Poor Plant Growth",
+    "Nutrient Deficiency",
+    "Plant Stress"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Pulses",
+    "Cereals",
+    "Oil Seeds"
+  ],
+
+  "applicationType": "mix",
+  "dosage": "2–3 ml per liter of water",
+  "frequency": "Every 10–15 days",
+
+  "ingredients": [
+    "Natural growth promoters",
+    "Plant extracts",
+    "Essential nutrients"
+  ],
+
+  "benefits": [
+    "Enhances plant vigor",
+    "Improves nutrient uptake",
+    "Supports uniform growth"
+  ],
+
+  "featured": true
+},
+{
+  "id": "BAANAM",
+  "name": "Baanam",
+  "shortDescription": "Targeted crop protection solution",
+  "description": "Baanam is designed to protect crops from specific stress factors and improve crop health. It supports better resistance and stable growth.",
+
+  "image": "https://drive.google.com/thumbnail?id=13lAnZRy96lrFWNkDIOLQf1If3KlH8Lk1&sz=w800",
+  "category": "plant-protection",
+
+  "problemsSolved": [
+    "Crop Stress",
+    "Damage Symptoms"
+  ],
+
+  "suitableCrops": [
+    "Maize",
+    "Vegetables",
+    "Field Crops"
+  ],
+
+  "applicationType": "spray",
+  "dosage": "As recommended",
+  "frequency": "As required",
+
+  "ingredients": [
+    "Plant-based compounds"
+  ],
+
+  "benefits": [
+    "Improves crop tolerance",
+    "Supports healthy development"
+  ],
+
+  "featured": false
+},
+{
+  "id": "Bullet",
+  "name": "Bullet",
+  "shortDescription": "Fast-acting plant protection formula",
+  "description": "Bullet is a fast-acting plant protection product designed to support crops under stress conditions and improve plant performance.",
+
+    "image": "https://drive.google.com/thumbnail?id=1IoFVlPP-h-jY9Erp8j_8JrzMYZQC3ZrO&sz=w800",
+  "category": "plant-protection",
+
+  "problemsSolved": [
+    "Plant Stress",
+    "Growth Reduction",
+    "Pest Attack",
+    "Fruit Issues"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Field Crops",
+    "Maize"
+  ],
+
+  "applicationType": "spray",
+  "dosage": "As recommended",
+  "frequency": "As required",
+
+  "ingredients": [
+    "Bio-active compounds"
+  ],
+
+  "benefits": [
+    "Quick action",
+    "Improves plant resilience"
+  ],
+
+  "featured": true
+},
+{
+  "id": "Don",
+  "name": "DON",
+  "shortDescription": "Improves plant strength and growth",
+  "description": "DON is formulated to support plant strength and improve overall growth. It helps crops perform better by enhancing nutrient utilization.",
+
+   "image": "https://drive.google.com/thumbnail?id=1Tk3abdpvgqCN7j1PO2zqZsqte1gpFK4V&sz=w800",
+  "category": "growth",
+
+  "problemsSolved": [
+    "Weak Growth",
+    "Low Plant Vigor",
+    "Fruit Issues",
+    "Pest Attack"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Fruits",
+    "Field Crops",
+    "Maize"
+  ],
+
+  "applicationType": "spray",
+  "dosage": "As recommended",
+  "frequency": "As required",
+
+  "ingredients": [
+    "Growth stimulants",
+    "Essential nutrients"
+  ],
+
+  "benefits": [
+    "Enhances plant vigor",
+    "Supports better yield"
+  ],
+
+  "featured": false
+},
+{
+  "id": "dr-soil rm",
+  "name": "Dr. Soil",
+  "shortDescription": "Improves soil health and nutrient availability",
+  "description": "Dr. Soil is a soil conditioner designed to enhance soil fertility, structure, and microbial activity. It improves nutrient availability and supports healthy root development for better crop performance.",
+
+ "image": "https://drive.google.com/thumbnail?id=1ci3-kRtCEEfgpotWWcvCwmlPJbJUZpoe&sz=w800",
+  "category": "soil-conditioner",
+
+  "problemsSolved": [
+    "Poor Soil Fertility",
+    "Low Nutrient Availability",
+    "Weak Root Development",
+    "Pest Attack"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Fruits",
+    "Cereals",
+    "Pulses",
+    "Plantation Crops"
+  ],
+
+  "applicationType": "Drip",
+  "dosage": "As recommended",
+  "frequency": "As required",
+
+  "ingredients": [
+    "Organic soil conditioners",
+    "Natural minerals",
+    "Beneficial microbes"
+  ],
+
+  "benefits": [
+    "Improves soil structure",
+    "Enhances nutrient uptake",
+    "Promotes healthy root growth"
+  ],
+
+  "featured": false
+},
+{
+  "id": "finish",
+  "name": "Finish Plant Protector",
+  "shortDescription": "Effective control of pests and crop stress",
+  "description": "Finish Plant Protector provides reliable protection against pests and stress factors affecting crops. It helps maintain healthy plant growth and improves overall crop resilience.",
+
+  "image": "https://drive.google.com/thumbnail?id=1gHMJ_7_dNvVCdCXnH-xMSw-xyrNmhCDt&sz=w800",
+
+  "category": "plant-protection",
+
+  "problemsSolved": [
+    "Pest Infestation",
+    "Leaf Damage",
+    "Plant Stress",
+    "Pest Attack"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Fruits",
+    "Cereals",
+    "Pulses"
+  ],
+
+  "applicationType": "spray",
+  "dosage": "3–5 ml per liter of water",
+  "frequency": "Every 7–10 days or as required",
+
+  "ingredients": [
+    "Botanical extracts",
+    "Natural plant oils"
+  ],
+
+  "benefits": [
+    "Protects crops from pests",
+    "Improves plant resistance",
+    "Supports healthy growth"
+  ],
+
+  "featured": false
+},
+{
+  "id": "flame new",
+  "name": "Flame",
+  "shortDescription": "Enhances plant energy and performance",
+  "description": "Flame is formulated to boost plant energy and improve growth performance. It supports crops during critical growth stages and helps plants withstand stress conditions.",
+"image": "https://drive.google.com/thumbnail?id=1MdKuQpYhbVRG-SR6oBh9lA47mNXWYhFJ&sz=w800",
+  "category": "growth",
+
+  "problemsSolved": [
+    "Low Plant Energy",
+    "Growth Slowdown",
+    "Stress Conditions",
+    "Pest Attack",
+    "Leaf issues"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Fruits",
+    "Field Crops"
+  ],
+
+  "applicationType": "spray",
+  "dosage": "As recommended",
+  "frequency": "As required",
+
+  "ingredients": [
+    "Growth stimulants",
+    "Bio-active compounds"
+  ],
+
+  "benefits": [
+    "Improves plant vigor",
+    "Enhances growth rate",
+    "Supports better yield"
+  ],
+
+  "featured": false
+},
+{
+  "id": "mantri",
+  "name": "Manthi Plant Protector",
+  "shortDescription": "Traditional formulation for crop protection",
+  "description": "Manthi Plant Protector is a traditional plant protection solution designed to safeguard crops from pests and stress. It supports plant health and ensures steady crop growth.",
+
+ "image": "https://drive.google.com/thumbnail?id=1UiSZMhIK-KEpIIt25NhrXh20n99-ynAU&sz=w800",
+  "category": "plant-protection",
+
+  "problemsSolved": [
+    
+    "Crop Stress",
+    "Plant Damage"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Spices",
+    "Field Crops",
+    "Rice"
+  ],
+
+  "applicationType": "mix",
+  "dosage": "As recommended",
+  "frequency": "As required",
+
+  "ingredients": [
+    "Herbal extracts",
+    "Plant-based compounds"
+  ],
+
+  "benefits": [
+    "Protects crops naturally",
+    "Improves plant health",
+    "Supports consistent growth"
+  ],
+
+  "featured": false
+},{
+  "id": "all-clear",
+  "name": "All Clear Plant Protector",
+  "shortDescription": "Broad-spectrum organic plant protection",
+  "description": "All Clear Plant Protector helps protect crops from common pests and environmental stress. It supports healthy plant growth and improves crop resilience using organic ingredients.",
+
+  "image": "https://drive.google.com/thumbnail?id=1a-NwpiJNuPFDEb69ygLErNUOPZTZJeJg&sz=w800",
+
+  "category": "plant-protection",
+
+  "problemsSolved": [
+    "Pest Damage",
+    "Crop Stress",
+    "Leaf Damage"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Chilli",
+    "Cotton",
+    "Fruits"
+  ],
+
+  "applicationType": "spray",
+  "dosage": "3–5 ml per liter of water",
+  "frequency": "Every 7–10 days",
+
+  "ingredients": [
+    "Organic oils",
+    "Plant extracts"
+  ],
+
+  "benefits": [
+    "Improves plant immunity",
+    "Protects crops naturally",
+    "Enhances growth and yield"
+  ],
+
+  "featured": true
+},
+{
+  "id": "amruth",
+  "name": "Amruth Plant Protector",
+  "shortDescription": "Organic solution for healthy crop growth",
+  "description": "Amruth Plant Protector is an organic formulation that strengthens plants, reduces pest impact, and supports overall crop vitality.",
+
+  "image": "https://drive.google.com/thumbnail?id=1I8PiLUF0H8mtByVqCsvhDhP1G4V0wyHX&sz=w800",
+
+
+  "category": "plant-protection",
+
+  "problemsSolved": [
+    "Weak Plant Growth",
+    "Pest Infestation",
+    "Nutrient Deficiency"
+  ],
+
+  "suitableCrops": [
+    "Rice",
+    "Vegetables",
+    "Pulses",
+    "Fruits"
+  ],
+
+  "applicationType": "mix",
+  "dosage": "4 ml per liter of water",
+  "frequency": "Every 10 days",
+
+  "ingredients": [
+    "Herbal oils",
+    "Natural plant compounds"
+  ],
+
+  "benefits": [
+    "Boosts plant strength",
+    "Improves crop resistance",
+    "Supports sustainable farming"
+  ],
+
+  "featured": false
+},
+{
+  "id": "dollar",
+  "name": "Dollar Plant Protector",
+  "shortDescription": "Enhances plant growth and root strength",
+  "description": "Dollar Plant Protector promotes strong root development and improves overall plant health, leading to better crop performance.",
+
+  "image": "https://drive.google.com/thumbnail?id=1TeqrwgqfeMglHWqZ_g1j7Vm51AKCMEt1&sz=w800",
+
+
+  "category": "plant-growth",
+
+  "problemsSolved": [
+    "Poor Root Growth",
+    "Slow Plant Development"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Paddy",
+    "Cereals",
+    "Horticulture Crops"
+  ],
+
+  "applicationType": "mix",
+  "dosage": "As recommended",
+  "frequency": "As required",
+
+  "ingredients": [
+    "Organic nutrients",
+    "Plant-based growth enhancers"
+  ],
+
+  "benefits": [
+    "Improves root strength",
+    "Enhances nutrient absorption",
+    "Promotes healthy growth"
+  ],
+
+  "featured": false
+},
+{
+  "id": "ranger",
+  "name": "Ranger Plant Protector",
+  "shortDescription": "Powerful organic protection for crops",
+  "description": "Ranger Plant Protector provides effective crop protection using organic ingredients. It helps control pests and supports healthy crop development.",
+
+  "image": "https://drive.google.com/thumbnail?id=1WKCuY4S0lt0DO7q3qZVSNYYT_6jGSKJL&sz=w800",
+
+
+
+  "category": "plant-protection",
+
+  "problemsSolved": [
+    "Pest Attacks",
+    "Plant Weakness",
+    "Crop Damage"
+  ],
+
+  "suitableCrops": [
+    "Cotton",
+    "Vegetables",
+    "Fruits",
+    "Field Crops"
+  ],
+
+  "applicationType": "spray",
+  "dosage": "3–4 ml per liter of water",
+  "frequency": "Every 7–10 days",
+
+  "ingredients": [
+    "Natural oils",
+    "Organic extracts"
+  ],
+
+  "benefits": [
+    "Protects crops effectively",
+    "Improves plant vigor",
+    "Eco-friendly and safe"
+  ],
+
+  "featured": true
+},
+{
+  "id": "repair",
+  "name": "Repair Plant Protector",
+  "shortDescription": "Helps plants recover from stress and damage",
+  "description": "Repair Plant Protector supports plant recovery from pest attack, nutrient stress, and environmental damage. It enhances plant vigor and restores healthy growth.",
+
+  "image": "https://drive.google.com/thumbnail?id=15vVAYps6yh9fkYLjC3lMEUvmNiUeVD7n&sz=w800",
+
+  "category": "plant-protection",
+
+  "problemsSolved": [
+    "Plant Stress",
+    "Growth Damage",
+    "Weak Plants"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Field Crops",
+    "Fruits",
+    "Pulses"
+  ],
+
+  "applicationType": "spray",
+  "dosage": "As recommended",
+  "frequency": "As required",
+
+  "ingredients": [
+    "Organic extracts",
+    "Plant nutrients"
+  ],
+
+  "benefits": [
+    "Improves plant recovery",
+    "Restores plant strength",
+    "Enhances growth"
+  ],
+
+  "featured": false
+},
+{
+  "id": "root-power",
+  "name": "Root Power",
+  "shortDescription": "Strengthens roots and improves nutrient uptake",
+  "description": "Root Power enhances root development, increases nutrient absorption, and supports strong early-stage plant growth.",
+
+  "image": "https://drive.google.com/thumbnail?id=12KI4c9hdqpunQB5XBQyaj7uin-iF49lh&sz=w800",
+  "category": "soil-health",
+
+  "problemsSolved": [
+    "Weak Roots",
+    "Poor Nutrient Uptake"
+  ],
+
+  "suitableCrops": [
+    "Maize",
+    "Rice",
+    "Vegetables",
+    "Fruits"
+  ],
+
+  "applicationType": "Drip",
+  "dosage": "As recommended",
+  "frequency": "At early growth stages",
+
+  "ingredients": [
+    "Organic minerals",
+    "Root stimulants"
+  ],
+
+  "benefits": [
+    "Stronger root system",
+    "Better nutrient absorption",
+    "Improved plant stability"
+  ],
+
+  "featured": false
+},
+{
+  "id": "pataas",
+  "name": "Pataas Plant Protector",
+  "shortDescription": "Protects crops from pests and stress",
+  "description": "Pataas Plant Protector provides effective organic protection against pests while supporting plant health and productivity.",
+
+  "image": "https://drive.google.com/thumbnail?id=1_p78JktTOwtuFg6rT1w0xxwel20aFare&sz=w800",
+  "category": "plant-protection",
+
+  "problemsSolved": [
+    "Pest Attack",
+    "Crop Stress"
+  ],
+
+  "suitableCrops": [
+    "Chilli",
+    "Vegetables",
+    "Field Crops",
+    "Spices"
+  ],
+
+  "applicationType": "spray",
+  "dosage": "As recommended",
+  "frequency": "As required",
+
+  "ingredients": [
+    "Organic oils",
+    "Natural plant extracts"
+  ],
+
+  "benefits": [
+    "Natural pest protection",
+    "Improves crop health",
+    "Safe for environment"
+  ],
+
+  "featured": false
+},
+{
+  "id": "raaju",
+  "name": "Raaju Plant Protector",
+  "shortDescription": "Enhances plant immunity and flowering",
+  "description": "Raaju Plant Protector improves plant resistance, supports flowering, and helps achieve healthier crop output.",
+
+  "image": "https://drive.google.com/thumbnail?id=1aeMWgp4X-dLAcpXAZ_3YWUiqiSiqYwHE&sz=w800",
+
+  "category": "plant-protection",
+
+  "problemsSolved": [
+    "Weak Immunity",
+    "Poor Flowering"
+  ],
+
+  "suitableCrops": [
+    "Flowers",
+    "Vegetables",
+    "Fruits"
+  ],
+
+  "applicationType": "spray",
+  "dosage": "As recommended",
+  "frequency": "During flowering stage",
+
+  "ingredients": [
+    "Organic plant compounds",
+    "Natural boosters"
+  ],
+
+  "benefits": [
+    "Boosts plant immunity",
+    "Improves flowering",
+    "Enhances yield quality"
+  ],
+
+  "featured": false
+},
+{
+  "id": "rakshak",
+  "name": "Rakshak Plant Protector",
+  "shortDescription": "Reliable protection against multiple crop threats",
+  "description": "Rakshak Plant Protector offers broad-spectrum organic protection, helping crops stay healthy and resistant to pests and environmental stress.",
+
+  "image": "https://drive.google.com/thumbnail?id=18kweO8AW_ksIX3MjpX5-vBvW07jKzn0W&sz=w800",
+
+  "category": "plant-protection",
+
+  "problemsSolved": [
+    "Pest Attacks",
+    "Crop Stress"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Pulses",
+    "Cereals"
+  ],
+
+  "applicationType": "spray",
+  "dosage": "As recommended",
+  "frequency": "As required",
+
+  "ingredients": [
+    "Natural oils",
+    "Organic protectants"
+  ],
+
+  "benefits": [
+    "Long-lasting protection",
+    "Safe for crops",
+    "Improves resilience"
+  ],
+
+  "featured": false
+},
+{
+  "id": "reform",
+  "name": "Reform Plant Protector",
+  "shortDescription": "Reforms plant health and crop strength",
+  "description": "Reform Plant Protector supports plant recovery and improves crop resistance. It helps maintain healthy growth and improves overall productivity.",
+
+  "image": "https://drive.google.com/thumbnail?id=1OvDgniQcR-WPmZTldNTrIMVJ-GDlPVao&sz=w800",
+
+  "category": "plant-protection",
+
+  "problemsSolved": [
+    "Crop Weakness",
+    "Stress Conditions"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Fruits",
+    "Field Crops"
+  ],
+
+  "applicationType": "mix",
+  "dosage": "As recommended",
+  "frequency": "As required",
+
+  "ingredients": [
+    "Organic extracts",
+    "Plant nutrients"
+  ],
+
+  "benefits": [
+    "Strengthens crops",
+    "Improves resistance",
+    "Boosts growth"
+  ],
+
+  "featured": false
+},
+{
+  "id": "suvarna-gulikalu",
+  "name": "Suvarna Gulikalu",
+  "shortDescription": "Organic nutrition for crop growth and yield",
+  "description": "Suvarna Gulikalu is an organic soil and crop nutrition solution that improves yield, strengthens plants, and enhances overall crop performance.",
+
+  "image": "https://drive.google.com/thumbnail?id=1ER8ZhK37Cz-d2sjKWXRvSIFV6w9kUv8V&sz=w800",
+
+  "category": "crop-nutrition",
+
+  "problemsSolved": [
+    "Low Yield",
+    "Nutrient Deficiency"
+  ],
+
+  "suitableCrops": [
+    "Rice",
+    "Maize",
+    "Vegetables",
+    "Pulses"
+  ],
+
+  "applicationType": "Drip",
+  "dosage": "As recommended",
+  "frequency": "As required",
+
+  "ingredients": [
+    "Organic minerals",
+    "Natural nutrients"
+  ],
+
+  "benefits": [
+    "Improves yield",
+    "Enhances soil fertility",
+    "Supports healthy growth"
+  ],
+
+  "featured": false
+},
+{
+  "id": "senapati",
+  "name": "Senapati Plant Protector",
+  "shortDescription": "Strong organic defense against pests",
+  "description": "Senapati Plant Protector provides robust organic protection against pests while maintaining plant safety and supporting healthy crop development.",
+
+  "image": "https://drive.google.com/thumbnail?id=1FYFmlOlSYgd0Jb6IQByEKBuElkb5OvSs&sz=w800",
+
+  "category": "plant-protection",
+
+  "problemsSolved": [
+    "Pest Infestation",
+    "Leaf Damage"
+  ],
+
+  "suitableCrops": [
+    "Vegetables",
+    "Spices",
+    "Field Crops"
+  ],
+
+  "applicationType": "spray",
+  "dosage": "As recommended",
+  "frequency": "As required",
+
+  "ingredients": [
+    "Natural plant oils",
+    "Herbal compounds"
+  ],
+
+  "benefits": [
+    "Effective pest control",
+    "Safe for crops",
+    "Improves plant strength"
+  ],
+
+  "featured": false
+}
+
+]
